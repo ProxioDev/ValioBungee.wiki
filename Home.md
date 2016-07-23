@@ -18,7 +18,7 @@ RedisBungee is currently used in production on several large and well-known Mine
 
 ## Installation. ##
 
-- Installation
+- [Installation](https://github.com/minecrafter/RedisBungee/wiki/Installation)
 - Usage
 - Configuration
 - FAQ
