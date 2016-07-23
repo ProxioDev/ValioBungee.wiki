@@ -27,5 +27,5 @@ RedisBungee is currently used in production on several large and well-known Mine
 
 - [Commands](https://github.com/minecrafter/RedisBungee/wiki/Commands)
 - [API](https://github.com/minecrafter/RedisBungee/wiki/API)
-- [Plugins with RedisBungee support(https://github.com/minecrafter/RedisBungee/wiki/Plugins)
+- [Plugins with RedisBungee support](https://github.com/minecrafter/RedisBungee/wiki/Plugins)
 
