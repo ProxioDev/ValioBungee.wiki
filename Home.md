@@ -20,12 +20,12 @@ RedisBungee is currently used in production on several large and well-known Mine
 
 - [Installation](https://github.com/minecrafter/RedisBungee/wiki/Installation)
 - [Usage](https://github.com/minecrafter/RedisBungee/wiki/Usage)
-- Configuration
-- FAQ
+- [Configuration](https://github.com/minecrafter/RedisBungee/wiki/Configuration)
+- [FAQ](https://github.com/minecrafter/RedisBungee/wiki/FAQ)
 
 ## Usage ##
 
-- Commands
-- API
-- Plugins with RedisBungee support
+- [Commands](https://github.com/minecrafter/RedisBungee/wiki/Commands)
+- [API](https://github.com/minecrafter/RedisBungee/wiki/API)
+- [Plugins with RedisBungee support(https://github.com/minecrafter/RedisBungee/wiki/Plugins)
 
