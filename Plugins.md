@@ -15,7 +15,7 @@ With these plugins, adding RedisBungee should "just work" with no changes.
 - [RedisMessage](http://www.spigotmc.org/resources/redismessage.9260/): Plugin is built on RedisBungee APIs.
 - [UntamedChat](http://www.spigotmc.org/resources/untamedchat.2520/): Plugin is built on RedisBungee APIs.
 - [FriendsNetwork](http://www.spigotmc.org/resources/friendsnetwork.5988/): Optionally integrates with RedisBungee.
-- [Party and Friends for Bungeecord Extended](https://www.spigotmc.org/resources/party-and-friends-for-bungeecord-extended-redis-edition-with-optional-redisbungee-support.14264/): Plugin is built on RedisBungee APIs.
+- [Party and Friends Extended Edition for Bungeecord](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-example-server-hexagonmc-eu.10123/): uses RedisBungee APIs as soon as RedisBungee is installed.
 
 
 ## Manual integration ##
