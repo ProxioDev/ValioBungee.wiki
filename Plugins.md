@@ -34,5 +34,4 @@ With these plugins, adding RedisBungee should "just work" with no changes.
 - [Global Perms](https://www.spigotmc.org/resources/global-perms.9932/)
 - [BungeeUtilsals](https://www.spigotmc.org/resources/bungeeutilisals.7865/): Need to set `Use-RedisBungee: true` in the configuration.
 - [ReporterGUI](https://www.spigotmc.org/resources/reportergui.8596/)
-- [FactionChatBC](https://www.spigotmc.org/resources/factionchatbc.18046/)
 - [PlayerBalancer](https://www.spigotmc.org/resources/10788/): You have to set the entry 'redisbungee' under 'settings' to 'true'
