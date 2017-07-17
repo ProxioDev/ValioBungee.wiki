@@ -9,12 +9,9 @@ The following (exhaustive) list of plugins below are RedisBungee-aware. If your 
 With these plugins, adding RedisBungee should "just work" with no changes.
 
 - [SimpleCommands](http://www.spigotmc.org/resources/simplecommands.289/): Automatic integration of RedisBungee data.
-- [BungeePlayerList](http://www.spigotmc.org/resources/bungeeplayerlist.686/): Automatic integration of RedisBungee data.
-- [AnimatedMOTD](http://www.spigotmc.org/resources/animatedmotd.1874/): Automatic integration of RedisBungee data.
 - [BungeeTabListPlus](http://www.spigotmc.org/resources/bungeetablistplus.313/): Automatic integration of RedisBungee data.
 - [RedisMessage](http://www.spigotmc.org/resources/redismessage.9260/): Plugin is built on RedisBungee APIs.
 - [UntamedChat](http://www.spigotmc.org/resources/untamedchat.2520/): Plugin is built on RedisBungee APIs.
-- [FriendsNetwork](http://www.spigotmc.org/resources/friendsnetwork.5988/): Optionally integrates with RedisBungee.
 - [Party and Friends Extended Edition for Bungeecord](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-example-server-hexagonmc-eu.10123/): uses RedisBungee APIs as soon as RedisBungee is installed.
 
 
@@ -29,7 +26,6 @@ With these plugins, adding RedisBungee should "just work" with no changes.
 - [UltimateVotes (Bungee)](http://www.spigotmc.org/resources/ultimatevotes-1-8-spigot-bungeecord-uuid.516/): Can run a command across the network using RedisBungee.
 - [BungeeTabComplete](http://www.spigotmc.org/resources/bungeetabcomplete.7328/): Requires toggling a setting in the config.yml file.
 - [GlobalTabList](http://www.spigotmc.org/resources/globaltablist.1117/): You must use a `{redis_count}` variable.
-- [Lobby Balancer](http://www.spigotmc.org/resources/bungeecord-lobby-balancer.2391/): Must set the ping strategy to `redisbungee`.
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/): You must use `%redisbungee_total%`, `%redisbungee_<server>`, and set `hooks.redisbungee: true`.
 - [Global Perms](https://www.spigotmc.org/resources/global-perms.9932/)
 - [BungeeUtilsals](https://www.spigotmc.org/resources/bungeeutilisals.7865/): Need to set `Use-RedisBungee: true` in the configuration.
