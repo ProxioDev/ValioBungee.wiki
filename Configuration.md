@@ -6,8 +6,8 @@ RedisBungee exposes several configuration options to specify a Redis server and 
 
 ### Example ###
     # RedisBungee configuration file.
-    # PLEASE READ THE WIKI: http://minecraft.imaginarycode.com/
-     
+    # PLEASE READ THE WIKI: https://github.com/Limework/RedisBungee/wiki
+    
     # The Redis server you use.
     # Get Redis from http://redis.io/
     redis-server: 127.0.0.1
@@ -18,10 +18,14 @@ RedisBungee exposes several configuration options to specify a Redis server and 
     # The default is 8. This setting should be left as-is unless you have some wildly
     # inefficient plugins or a lot of players.
     max-redis-connections: 8
-     
+    
+    # since redis can support ssl by version 6 you can use ssl in redis bungee too! 
+    # you must disable this if redis version is under 6 you must disable this or connection wont work!!!
+    useSSL: false
+    
     # An identifier for this BungeeCord instance.
     server-id: test1
-     
+    
     # Whether or not RedisBungee should install its version of regular BungeeCord commands.
     # Often, the RedisBungee commands are desired, but in some cases someone may wish to
     # override the commands using another plugin.
@@ -32,7 +36,7 @@ RedisBungee exposes several configuration options to specify a Redis server and 
     # Please note that with build 787+, most commands overridden by RedisBungee were moved to
     # modules, and these must be disabled or overridden yourself.
     register-bungee-commands: true
-     
+    
     # A list of IP addresses for which RedisBungee will not modify the response for, useful for automatic
     # restart scripts.
     exempt-ip-addresses: []
@@ -43,12 +47,15 @@ RedisBungee exposes several configuration options to specify a Redis server and 
 
 These specify the connection details to your Redis server. redis-server is the IP address to the server, redis-port is the port where your Redis server is bound, and redis-password is your AUTH/requirepass password (if you have one).
 
-### max-redis-connections ###
-
+### max-redis-connections ### 
+Default: 8 
 **Leave this setting alone**. The default setting usually works fine. Only modify this setting if we recommend doing so.
 
-### server-id ###
+### useSSL ###
+Default: false
+enable this if you have ssl certs if you don't just disable it but its not recommended.
 
+### server-id ###
 This is the ID that this BungeeCord may be identified by RedisBungee as being. This is an important setting to change - you can not have more than one instance of RedisBungee using the same server ID, as this will lead to data inconsistency issues, and RedisBungee will not be enabled unless the server had been offline for more than 20 seconds.
 
 ### register-bungee-commands ###

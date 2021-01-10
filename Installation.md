@@ -20,13 +20,6 @@ Installing RedisBungee and connecting it to your other Bungees is easy.
 - Modify plugins/RedisBungee/config.yml, especially the server-id and redis-server. See the configuration page for more details.
 - Start and enjoy!
 
-## RedisBungee 0.2.5 and below ##
-
-- Download RedisBungee and place it in your proxy's plugins folder.
-- Start then stop the proxy.
-- Modify plugins/RedisBungee/config.yml, especially the server-id, redis-server, and linked-servers. It is imperative you include all your proxies in the linked-servers definition!
-- Start and enjoy!
-
 ### Note about modules ###
 
 As of build `#787` and above, BungeeCord now includes a modules system. RedisBungee 0.3 will automatically load after these load, but this is only supported by new builds of BungeeCord. If you must use 0.2.x, you will need to disable cmd_list and cmd_find so RedisBungee can replace them. To do this:

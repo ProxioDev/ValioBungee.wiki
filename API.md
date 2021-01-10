@@ -12,23 +12,24 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 
 The recommended way to access RedisBungee is via the RedisBungee Java API, which is available to BungeeCord plugins.
 
-The Javadoc for the API is available from [md_5's build server](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html).
+The Javadoc for the API is available from [Limework website!](https://limework.net/JavaDocs/RedisBungee/).
 
 ### Maven ###
 
 The following repository has all RedisBungee builds:
 
-    <repository>
-        <id>md_5-snapshots</id>
-        <url>http://repo.md-5.net/content/repositories/snapshots/</url>
-    </repository>
+Disclaimer this repo doesn't work. Limework.net will our building server soon!
+so clone the project and do:
+`mvnw clean install`
+ 
+``We will have our maven repo soon!!``
 
 Afterwards, you can add the dependency:
 
     <dependency>
         <groupId>com.imaginarycode.minecraft</groupId>
         <artifactId>RedisBungee</artifactId>
-        <version>0.3.6-SNAPSHOT</version>
+        <version>0.6-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
 

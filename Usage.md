@@ -25,7 +25,7 @@ In general, plugins that use player-targeted messages that perform actions (like
 Adding a new proxy is simple:
 
 - Configure the new BungeeCord to have the same servers as your existing ones.
-- Follow the [install](https://github.com/minecrafter/RedisBungee/wiki/Installation) guide, but make sure your server-id is not used by another BungeeCord instance and that the redis-server connects to the same Redis server as your other instances.
+- Follow the [install](https://github.com/Limework/RedisBungee/wiki/Installation) guide, but make sure your server-id is not used by another BungeeCord instance and that the redis-server connects to the same Redis server as your other instances.
 
 
 Not following these steps correctly will **cause issues**!

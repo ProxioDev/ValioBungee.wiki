@@ -110,8 +110,3 @@ RedisBungee has an intentionally limited scope. In general, if it involves a fea
 The source code is available on [GitHub](https://github.com/thechunknetwork/RedisBungee) and is licensed under the [Unlicense](http://unlicense.org/) (previous to June 9, 2015, I used the WTFPL). However, I would like it if you submitted me pull requests.
 
 ## Do you have a Maven repository? ##
-
-    <repository>
-    	<id>md_5-snapshots</id>
-    	<url>http://repo.md-5.net/content/repositories/snapshots/</url>
-    </repository>
