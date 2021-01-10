@@ -16,8 +16,10 @@ The Javadoc for the API is available from [Limework website!](https://limework.n
 
 ### Maven ###
 
-The following repository has all RedisBungee builds:
-Disclaimer original maven repo doesn't work. Limework.net will new Maven server / building server soon!
+~~The following repository has all RedisBungee builds:~~
+
+Disclaimer original maven repo doesn't work. Limework.net will new have Maven server and building server soon!
+
 so just clone the RedisBungee project and open cmd or terminal and type:
 
 `mvnw clean install`
