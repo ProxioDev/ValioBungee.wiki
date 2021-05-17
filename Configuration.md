@@ -25,6 +25,9 @@ RedisBungee exposes several configuration options to specify a Redis server and 
     
     # An identifier for this BungeeCord instance.
     server-id: test1
+    # Should use random string? if enabled proxy id will be like this "test1-66cd2aeb-91f3-43a7-a106-e0307b098652"
+    # this great for servers who run replicas in Kubernetes or any auto deploying replica service
+    use-random-id-string: false
     
     # Whether or not RedisBungee should install its version of regular BungeeCord commands.
     # Often, the RedisBungee commands are desired, but in some cases someone may wish to
@@ -57,6 +60,11 @@ enable this if you have ssl certs if you don't just disable it but its not recom
 
 ### server-id ###
 This is the ID that this BungeeCord may be identified by RedisBungee as being. This is an important setting to change - you can not have more than one instance of RedisBungee using the same server ID, as this will lead to data inconsistency issues, and RedisBungee will not be enabled unless the server had been offline for more than 20 seconds.
+
+### use-random-id-string ###
+This useful for who use replica bungeecord instances.
+how it works is, this uses server-id and value is "test1", field to if this option is enabled server id will be "test1-66cd2aeb-91f3-43a7-a106-e0307b098652"
+and last value is random UUID generated, so every proxy restart it will get new random UUID!
 
 ### register-bungee-commands ###
 
