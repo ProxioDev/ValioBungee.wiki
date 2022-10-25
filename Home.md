@@ -1,3 +1,5 @@
+### *THIS WIKI IS DEPRECATED* 
+
 **RedisBungee** is the leading player synchronization system for BungeeCord.
 
 ----------
