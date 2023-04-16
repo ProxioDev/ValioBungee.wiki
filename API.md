@@ -12,7 +12,7 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 
 The recommended way to access RedisBungee is via the RedisBungee Java API, which is available to BungeeCord plugins.
 
-The Javadoc for the API is available from [Limework website!](https://limework.net/JavaDocs/RedisBungee/).
+The Javadoc for the API is available from [Project readme #JavaDocs](https://github.com/ProxioDev/RedisBungee#javadocs).
 
 ### Maven ###
 
