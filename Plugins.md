@@ -2,6 +2,9 @@
 
 ----------
 
+### Limework: we don't know if these plugins being developed anymore or they still compatible.
+ 
+
 The following (exhaustive) list of plugins below are RedisBungee-aware. If your plugin supports RedisBungee, let me know and I will add it to this page.
 
 ## Automatic integration ##
