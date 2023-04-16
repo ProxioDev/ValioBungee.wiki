@@ -1,6 +1,4 @@
-### *THIS WIKI IS DEPRECATED* 
-
-**RedisBungee** is the leading player synchronization system for BungeeCord.
+**RedisBungee** is the leading player synchronization system for BungeeCord / Velcoity proxies.
 
 ----------
 
@@ -12,7 +10,7 @@ RedisBungee is currently used in production on several large and well-known Mine
 ## Features. ##
 
 - **Synchronizes most player information**, including network count.
-- **Graceful degradation**, If a BungeeCord instance goes down, your network doesn't go down. Only a portion of it does.
+- **Graceful degradation**, If a BungeeCord Or Velocity instance goes down, your network doesn't go down. Only a portion of it does.
 - **Highly scalable**, RedisBungee has supported networks with thousands of concurrent players online. Don't believe it? Just ask.
 - **Meticulously optimized**, for the highest performance.
 - **Powered by [Redis](http://redis.io/)**, a flexible key-store value with many libraries available for it.
