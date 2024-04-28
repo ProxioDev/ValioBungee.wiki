@@ -7,6 +7,7 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 ## Jitpack repo setup ##
 
 [![](https://jitpack.io/v/ProxioDev/redisbungee.svg)](https://jitpack.io/#ProxioDev/redisbungee)
+
 Since RedisBungee uses jitpack, we need to setup jitpack repository in the project
 
 * maven
@@ -95,16 +96,18 @@ public class PluginMainClass {
 }
 ```
 
-### access the API
+### Access the API
+
+Each platform got it own RedisBungeeAPI class [for example velocity'](https://github.com/ProxioDev/RedisBungee/blob/main/RedisBungee-Velocity/src/main/java/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.java) which implements [AbstractRedisBungeeAPI](https://github.com/ProxioDev/RedisBungee/blob/main/RedisBungee-API/src/main/java/com/imaginarycode/minecraft/redisbungee/AbstractRedisBungeeAPI.java)
 
 ```java
+RedisBungeeAPI api = RedisBungeeAPI.getRedisBungeeApi();
 
+int playerCount = api.getPlayerCount(); // network players count
 
+String proxyId = api.getProxyId(); // Current proxy id
 
 ```
-
-
-
 
 
 ### Javadocs
