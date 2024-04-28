@@ -1,5 +1,4 @@
-RedisBungee is pragmatically accessible in a few ways.
--------------------------------------------------------
+# RedisBungee Java API
 
 ## API stability ##
 
