@@ -1,7 +1,3 @@
-**RedisBungee** is the leading player synchronization system for BungeeCord / Velcoity proxies.
-
-----------
-
 RedisBungee shares data using the [Redis](http://redis.io/) key-value store.
 
 RedisBungee is currently used in production on several large and well-known Minecraft networks, making it a logical addition to your network if you are looking to grow.
@@ -21,7 +17,6 @@ RedisBungee is currently used in production on several large and well-known Mine
 - [Installation](https://github.com/Limework/RedisBungee/wiki/Installation)
 - [Usage](https://github.com/Limework/RedisBungee/wiki/Usage)
 - [Configuration](https://github.com/Limework/RedisBungee/wiki/Configuration)
-- [FAQ](https://github.com/Limework/RedisBungee/wiki/FAQ)
 
 ## Usage ##
 

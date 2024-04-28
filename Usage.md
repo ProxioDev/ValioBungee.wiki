@@ -1,6 +1,3 @@
-**RedisBungee** is the leading player synchronization system for BungeeCord.
-
-----------
 
 This page explains the configuration and usage of a RedisBungee setup after it has been installed.
 

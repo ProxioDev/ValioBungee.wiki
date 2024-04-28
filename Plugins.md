@@ -1,8 +1,4 @@
-**RedisBungee** is the leading player synchronization system for BungeeCord.
-
-----------
-
-### Limework: we don't know if these plugins being developed anymore or they still compatible.
+### Limework: we don't know if these plugins being developed anymore or they still compatible, as we will not update the list.
  
 
 The following (exhaustive) list of plugins below are RedisBungee-aware. If your plugin supports RedisBungee, let me know and I will add it to this page.

@@ -1,7 +1,3 @@
-**RedisBungee** is the leading player synchronization system for BungeeCord.
-
-----------
-
 RedisBungee is pragmatically accessible in a few ways.
 
 ## API stability ##
@@ -10,30 +6,14 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 
 ## Recommended: The RedisBungee Java API (BungeeCord) ##
 
-The recommended way to access RedisBungee is via the RedisBungee Java API, which is available to BungeeCord plugins.
+UNDER CONSTRUCTION
 
-The Javadoc for the API is available from [Project readme #JavaDocs](https://github.com/ProxioDev/RedisBungee#javadocs).
 
-### Maven ###
+### gradle ###
 
-~~The following repository has all RedisBungee builds:~~
+UNDER CONSTRUCTION
 
-Disclaimer original maven repo doesn't work. Limework.net will new have Maven server and building server soon!
-
-so just clone the RedisBungee project and open cmd or terminal and type:
-
-`mvnw clean install`
-
-Afterwards, you can add the dependency:
-
-    <dependency>
-        <groupId>com.imaginarycode.minecraft</groupId>
-        <artifactId>RedisBungee</artifactId>
-        <version>0.6-SNAPSHOT</version>
-        <scope>provided</scope>
-    </dependency>
-
-## Plugin Messaging (Bukkit) ##
+## Plugin Messaging (Bukkit or any downstream server) ##
 
 From Bukkit, you can access some RedisBungee functionality via the plugin messaging API. RedisBungee listens on its own plugin messaging channel (RedisBungee), and expects all messages in Data{Input,Output}Stream format.
 
@@ -91,7 +71,8 @@ From Bukkit, you can access some RedisBungee functionality via the plugin messag
 
 ## Redis PubSub ##
 
-RedisBungee supports Redis PubSub. PUBLISH a command to `redisbungee-allservers` to a BungeeCord command on all servers, or `redisbungee-<SERVERID>` to invoke the command on just one server. You can also listen on a separate PubSub channel and handle the PubSubMessageEvent event for it, starting with RedisBungee 0.3. See the [registerPubSubChannels()](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html#registerPubSubChannels(java.lang.String...)), [unregisterPubSubChannels()](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html#unregisterPubSubChannels(java.lang.String...)) and [PubSubMessageEvent](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/events/PubSubMessageEvent.html).
+~~RedisBungee supports Redis PubSub. PUBLISH a command to `redisbungee-allservers` to a BungeeCord command on all servers, or `redisbungee-<SERVERID>` to invoke the command on just one server. You can also listen on a separate PubSub channel and handle the PubSubMessageEvent event for it, starting with RedisBungee 0.3. See the [registerPubSubChannels()](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html#registerPubSubChannels(java.lang.String...)), [unregisterPubSubChannels()](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html#unregisterPubSubChannels(java.lang.String...)) and [PubSubMessageEvent](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/events/PubSubMessageEvent.html).~~
+no longer needed to register a channel after 0.12.0 due switch to streams
 
 If you are invoking a command, make sure that the sender is an instance of `RedisBungeeCommandSender`!
 

@@ -1,30 +1,21 @@
-**RedisBungee** is the leading player synchronization system for BungeeCord.
-
-----------
-
-Installing RedisBungee and connecting it to your other Bungees is easy.
+Installing RedisBungee and connecting it to your other proxies is easy.
 
 ## Requirements ##
 
-- A [Redis](http://redis.io/) server.
-	- If you are running Debian 8 or Ubuntu 14.04 and above, a suitable server can be installed by running apt-get install redis-server as root.
-	- If you are running CentOS 6, you'll need to compile Redis from source. The version in EPEL is not supported by RedisBungee as of 0.3.8.
-	- If you are running CentOS 7, a suitable server can be installed by running yum install redis.
-	- If you do not have Redis available in your system repositories, or it doesn't contain Redis 2.6 or above, you can download and install it from the [official website](http://redis.io/download).
-- Properly synchronized time between all your Bungees. RedisBungee will have problems when your system time is around 27 seconds earlier than another Bungee's. Configuring NTP will usually take care of this for you.
+- A 'redis' or 'valkey' or 'keydb 'server 
+	- Redis after version 7.2.4 is no longer free and opensource here is some alternatives
+		- 'valkey' https://valkey.io/
+		- 'keydb' https://docs.keydb.dev
+- A proxy
+	- Velocity
+	- Bungeecord, Waterfall
+	
+- Properly synchronized time between all your proxies. RedisBungee will have problems when your system time is around 30 seconds earlier than another Bungee's. Configuring NTP will usually take care of this for you.
 
-## RedisBungee 0.3 and above ##
 
-- Download RedisBungee and place it in your proxy's plugins folder.
-- Start then stop the proxy.
-- Modify plugins/RedisBungee/config.yml, especially the server-id and redis-server. See the configuration page for more details.
-- Start and enjoy!
 
-### Note about modules ###
+## Installation ##
 
-As of build `#787` and above, BungeeCord now includes a modules system. RedisBungee 0.3 will automatically load after these load, but this is only supported by new builds of BungeeCord. If you must use 0.2.x, you will need to disable cmd_list and cmd_find so RedisBungee can replace them. To do this:
-
-- Stop your proxy.
-- Delete modules/cmd_list.jar and modules/cmd_find.jar.
-- Edit modules.yml and remove the lines - jenkins://cmd_list and - jenkins://cmd_find.
-- Restart your proxy.
+1. Download RedisBungee for your proxy platform from https://github.com/ProxioDev/RedisBungee/releases
+2. install the plugin into the plugins folder
+3. configure the proxy SEE [Configuration](https://github.com/Limework/RedisBungee/wiki/Configuration)
