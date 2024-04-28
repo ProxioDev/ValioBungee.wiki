@@ -6,6 +6,7 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 
 ## Jitpack repo setup ##
 
+[![](https://jitpack.io/v/ProxioDev/redisbungee.svg)](https://jitpack.io/#ProxioDev/redisbungee)
 Since RedisBungee uses jitpack, we need to setup jitpack repository in the project
 
 * maven
@@ -24,7 +25,7 @@ repositories {
 }
 ```
 
-## For Bungeecord / waterfall
+### For Bungeecord / waterfall
 We need to import the RedisBungee-Bungee Module
 
 * maven
@@ -56,7 +57,7 @@ author: idk
 depends: [ RedisBungee ]
 ```
 
-## For velocity
+### For velocity
 
 * maven
 ```xml
@@ -94,12 +95,28 @@ public class PluginMainClass {
 }
 ```
 
+### access the API
 
-## Javadocs
+```java
+
+
+
+```
+
+
+
+
+
+### Javadocs
 
 * API: https://ci.limework.net/RedisBungee/RedisBungee-API/build/docs/javadoc/
 * Velocity: https://ci.limework.net/RedisBungee/RedisBungee-Velocity/build/docs/javadoc/
 * Bungeecord: https://ci.limework.net/RedisBungee/RedisBungee-Bungee/build/docs/javadoc/
+
+
+
+
+
 
 ## Plugin Messaging (Bukkit or any downstream server) ##
 
