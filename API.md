@@ -8,14 +8,18 @@ In general, API-breaking changes are only introduced for new major releases (e.g
 
 UNDER CONSTRUCTION
 
-
 ### gradle ###
 
 UNDER CONSTRUCTION
 
 ## Plugin Messaging (Bukkit or any downstream server) ##
 
-From Bukkit, you can access some RedisBungee functionality via the plugin messaging API. RedisBungee listens on its own plugin messaging channel (RedisBungee), and expects all messages in Data{Input,Output}Stream format.
+From Bukkit, you can access some RedisBungee functionality via the plugin messaging API. RedisBungee listens on its own plugin messaging channels
+
+- 'legacy:redisbungee' or 'redisbungee' for pre 1.13
+- RedisBungee
+
+and expects all messages in Data{Input,Output}Stream format.
 
 ### Examples ###
 

@@ -1,11 +1,12 @@
 ## RedisBungee commands
 Only one command '/rb' with permission 'redisbungee.command.use'
 with sub commands:
-    - "help" shows the help page
-    - "clean" cleans up the redisbungee uuid resolver cache
-    - "show" shows the network id along side list of proxies currently online
-    - "info" shows current redisbungee build info
-    
+
+- "help" shows the help page
+- "clean" cleans up the redisbungee uuid resolver cache
+- "show" shows the network id along side list of proxies currently online
+- "info" shows current redisbungee build info
+
 ## RedisBungee legacy commands pre fork  ##
 
 | Command  	| Permission Node  				|	 Description  																				|
