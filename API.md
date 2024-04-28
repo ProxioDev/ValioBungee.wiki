@@ -1,12 +1,11 @@
-# API
-
 RedisBungee is pragmatically accessible in a few ways.
+-------------------------------------------------------
 
 ## API stability ##
 
 In general, API-breaking changes are only introduced for new major releases (e.g. 0.2.5 to 0.3).
 
-## The RedisBungee Java API ##
+## Jitpack repo setup ##
 
 Since RedisBungee uses jitpack, we need to setup jitpack repository in the project
 
