@@ -107,6 +107,14 @@ int playerCount = api.getPlayerCount(); // network players count
 
 String proxyId = api.getProxyId(); // Current proxy id
 
+// lets kick a player in the network, message uses Adventure api component class
+
+UUID player = api.getUuidFromName("Ham1255"); // uses uuid cache if username for uuid exists
+
+api.kickPlayer(player, Component.text("lmao, you got kicked"));
+
+// you can view classes / java docs for more info about methods in API
+
 ```
 
 
