@@ -14,6 +14,14 @@ Installing RedisBungee and connecting it to your other proxies is easy.
 
 
 
+# Supported Redis versions
+| Redis version       | Supported    |
+|:-------------------:|:------------:|
+|     6 1.x and below | &#x2716;     |
+|     6.2.x           | &#x2714;     |
+|     7.x.x           | &#x2714;     |
+
+
 ## Installation ##
 
 1. Download RedisBungee for your proxy platform from https://github.com/ProxioDev/RedisBungee/releases

@@ -1,16 +1,107 @@
+# API
+
 RedisBungee is pragmatically accessible in a few ways.
 
 ## API stability ##
 
 In general, API-breaking changes are only introduced for new major releases (e.g. 0.2.5 to 0.3).
 
-## Recommended: The RedisBungee Java API (BungeeCord) ##
+## The RedisBungee Java API ##
 
-UNDER CONSTRUCTION
+Since RedisBungee uses jitpack, we need to setup jitpack repository in the project
 
-### gradle ###
+* maven
+```xml
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+```
+* gradle (kotlin dsl)
+```kotlin
+repositories {
+    maven("https://jitpack.io/")
+}
+```
 
-UNDER CONSTRUCTION
+## For Bungeecord / waterfall
+We need to import the RedisBungee-Bungee Module
+
+* maven
+```xml
+	<dependency>
+	    <groupId>com.github.proxiodev.redisbungee</groupId>
+	    <artifactId>RedisBungee-Bungee</artifactId>
+	    <version>VERSION</version>
+	    <scope>provided</scope>
+	    <!-- <classifier>all</classifier>  USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOCATION -->
+	</dependency>
+	
+```
+* Gradle kotlin dsl
+```
+implementation("com.github.ProxioDev.redisbungee:RedisBungee-Bungee:0.11.0")
+
+// USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOACTION AND REMOVE THE ABOVE STATEMENT
+implementation("com.github.ProxioDev.redisbungee:RedisBungee-Bungee:0.11.0:all") {
+        exclude("redis.clients", "jedis")
+}
+```
+then in your project plugin.yml add `RedisBungee` to `depends` like this
+```yaml
+name: "yourplugin"
+main: your.main.class
+version: 1.0.0-SNAPSHOT
+author: idk
+depends: [ RedisBungee ]
+```
+
+## For velocity
+
+* maven
+```xml
+	<dependency>
+	    <groupId>com.github.proxiodev.redisbungee</groupId>
+	    <artifactId>RedisBungee-Velocity</artifactId>
+	    <version>VERSION</version>
+	    <scope>provided</scope>
+	    <!-- <classifier>all</classifier>  USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOCATION -->
+	</dependency>
+```
+* gradle (kotlin dsl)
+
+```
+implementation("com.github.ProxioDev.redisbungee:RedisBungee-Velocity:0.11.0")
+
+// USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOACTION AND REMOVE THE ABOVE STATEMENT
+implementation("com.github.ProxioDev.redisbungee:RedisBungee-Velocity:0.11.0:all") {
+        exclude("redis.clients", "jedis")
+}
+```
+
+then to make your plugin depends on RedisBungee, make sure your plugin class Annotation have `@Dependency(id = "redisbungee")` like this
+```java
+@Plugin(
+  id = "myplugin",
+  name = "My Plugin",
+  version = "0.1.0-beta",
+  dependencies = {
+    @Dependency(id = "redisbungee")
+  }
+)
+public class PluginMainClass {
+
+}
+```
+
+
+## Javadocs
+
+* API: https://ci.limework.net/RedisBungee/RedisBungee-API/build/docs/javadoc/
+* Velocity: https://ci.limework.net/RedisBungee/RedisBungee-Velocity/build/docs/javadoc/
+* Bungeecord: https://ci.limework.net/RedisBungee/RedisBungee-Bungee/build/docs/javadoc/
 
 ## Plugin Messaging (Bukkit or any downstream server) ##
 
