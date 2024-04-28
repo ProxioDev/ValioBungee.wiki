@@ -1,5 +1,5 @@
 ## RedisBungee commands
-Only one command '/rb' with permission 'redisbungee.command.use'
+command '/rb' with permission 'redisbungee.command.use'
 with sub commands:
 
 - "help" shows the help page
@@ -7,7 +7,7 @@ with sub commands:
 - "show" shows the network id along side list of proxies currently online
 - "info" shows current redisbungee build info
 
-## RedisBungee legacy commands pre fork  ##
+## RedisBungee legacy commands ##
 
 | Command  	| Permission Node  				|	 Description  																				|
 |---		|---							|---																							|
