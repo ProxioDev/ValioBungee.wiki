@@ -157,7 +157,7 @@ and expects all messages in Data{Input,Output}Stream format.
 |---			|---				|---																					| --- 	|
 | PlayerList  	| Server or ALL		| The command returned (but see the notes), then a comma-separated list of players.		| Due to a bug (fixed in 0.3.2), the first string of the response was **Players**, not **PlayerList**.		|
 | PlayerCount  	| Server or ALL		| The command returned, then the number of players found.  								|		|
-| LastOnline  	| See `Definitions`	| The command returned, then a long specified by the output of the [getLastOnline()](http://ci.md-5.net/job/RedisBungee/javadoc/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.html#getLastOnline%28java.util.UUID%29) API. |		|
+| LastOnline  	| See `Definitions`	| The command returned, then a long specified by the output of the [getLastOnline()](https://ci.limework.net/RedisBungee/RedisBungee-API/build/docs/javadoc/com/imaginarycode/minecraft/redisbungee/AbstractRedisBungeeAPI.html#getLastOnline(java.util.UUID)) API. |		|
 | Proxy  		| *none*			| The command returned, then the proxy's name  											| Introduced in 0.3.6 (June 29, 2015)		|
 | ServerPlayers | COUNT or PLAYERS	| The command returned, then the type specified, then a serialized multimap  			| Introduced in 0.3.6 (June 29, 2015)  	|
 
