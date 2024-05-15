@@ -4,9 +4,12 @@
 
 In general, API-breaking changes are only introduced for new major releases (e.g. 0.2.5 to 0.3).
 
+Any changes made after limework fork 0.6.5+ are subject to be removed but Bungeecord version should be backward compatible with RedisBungee 0.5 pre fork.
+
+
 ## Jitpack repo setup ##
 
-[![](https://jitpack.io/v/ProxioDev/redisbungee.svg)](https://jitpack.io/#ProxioDev/redisbungee)
+[![](https://jitpack.io/v/ProxioDev/ValioBungee.svg)](https://jitpack.io/#ProxioDev/ValioBungee)
 
 Since RedisBungee uses jitpack, we need to setup jitpack repository in the project
 
@@ -32,22 +35,16 @@ We need to import the RedisBungee-Bungee Module
 * maven
 ```xml
 	<dependency>
-	    <groupId>com.github.proxiodev.redisbungee</groupId>
+        <groupId>com.github.ProxioDev.ValioBungee</groupId>
 	    <artifactId>RedisBungee-Bungee</artifactId>
-	    <version>VERSION</version>
+	    <version>0.12.3</version>
 	    <scope>provided</scope>
-	    <!-- <classifier>all</classifier>  USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOCATION -->
 	</dependency>
 	
 ```
 * Gradle kotlin dsl
 ```
-implementation("com.github.ProxioDev.redisbungee:RedisBungee-Bungee:0.11.0")
-
-// USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOACTION AND REMOVE THE ABOVE STATEMENT
-implementation("com.github.ProxioDev.redisbungee:RedisBungee-Bungee:0.11.0:all") {
-        exclude("redis.clients", "jedis")
-}
+compileOnly("com.github.ProxioDev.ValioBungee:RedisBungee-Bungee:0.12.3")
 ```
 then in your project plugin.yml add `RedisBungee` to `depends` like this
 ```yaml
@@ -63,22 +60,17 @@ depends: [ RedisBungee ]
 * maven
 ```xml
 	<dependency>
-	    <groupId>com.github.proxiodev.redisbungee</groupId>
+	    <groupId>com.github.ProxioDev.ValioBungee</groupId>
 	    <artifactId>RedisBungee-Velocity</artifactId>
-	    <version>VERSION</version>
+	    <version>0.12.3</version>
 	    <scope>provided</scope>
-	    <!-- <classifier>all</classifier>  USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOCATION -->
 	</dependency>
 ```
 * gradle (kotlin dsl)
 
-```
-implementation("com.github.ProxioDev.redisbungee:RedisBungee-Velocity:0.11.0")
+```kotline
+compileOnly("com.github.ProxioDev.ValioBungee:RedisBungee-Velocity:0.12.3")
 
-// USE THIS IF YOU WANT TO USE INCLUDED JEDIS LIB BECAUSE OF RELOACTION AND REMOVE THE ABOVE STATEMENT
-implementation("com.github.ProxioDev.redisbungee:RedisBungee-Velocity:0.11.0:all") {
-        exclude("redis.clients", "jedis")
-}
 ```
 
 then to make your plugin depends on RedisBungee, make sure your plugin class Annotation have `@Dependency(id = "redisbungee")` like this
@@ -98,7 +90,7 @@ public class PluginMainClass {
 
 ### Access the API
 
-Each platform got it own RedisBungeeAPI class [for example velocity'](https://github.com/ProxioDev/RedisBungee/blob/main/RedisBungee-Velocity/src/main/java/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.java) which implements [AbstractRedisBungeeAPI](https://github.com/ProxioDev/RedisBungee/blob/main/RedisBungee-API/src/main/java/com/imaginarycode/minecraft/redisbungee/AbstractRedisBungeeAPI.java)
+Each platform got it own RedisBungeeAPI class [for example velocity'](https://github.com/ProxioDev/ValioBungee/blob/main/RedisBungee-Velocity/src/main/java/com/imaginarycode/minecraft/redisbungee/RedisBungeeAPI.java) which implements [AbstractRedisBungeeAPI](https://github.com/ProxioDev/ValioBungee/blob/main/api/src/main/java/com/imaginarycode/minecraft/redisbungee/AbstractRedisBungeeAPI.java)
 
 ```java
 RedisBungeeAPI api = RedisBungeeAPI.getRedisBungeeApi();
@@ -117,16 +109,102 @@ api.kickPlayer(player, Component.text("lmao, you got kicked"));
 
 ```
 
+## Relocation / Access built-in UnifiedJedis
+
+### UnifiedJedis
+
+this should return non closeable version of unifiedjedis, so we don't need api users to kill the connection to the db
+```java
+UnifiedJedis jedis = RedisBungeeAPI.getRedisBungeeApi().getSummoner().obtainResource();
+```
+note: that UnifiedJedis is Parent class of most Jedis stuff like JedisPooled and JedisCluster.
+
+### Relocation
+
+Because RedisBungee shades and relocates the jedis lib we need to make our plugin relocated to package path
+
+an example for Gradle shadow in kotlin dsl:
+
+```kotlin
+
+plugins {
+    java
+    id("com.github.johnrengelman.shadow") version "8.1.1" // load the gradle shadow 
+
+}
+
+group = "org.example1"
+version = "1.0-SNAPSHOT"
+
+repositories {
+    mavenCentral()
+    maven {
+        name = "sonatype"
+        url = uri("https://oss.sonatype.org/content/groups/public/")
+    }
+    maven {
+        name = "papermc-repo"
+        url = uri("https://repo.papermc.io/repository/maven-public/")
+    }
+    maven {
+        url = uri("https://jitpack.io")
+    }
+}
+
+dependencies {
+    compileOnly("io.github.waterfallmc:waterfall-api:1.20-R0.1-SNAPSHOT")
+    compileOnly("com.github.ProxioDev.ValioBungee:RedisBungee-Bungee:0.12.3")
+}
+
+tasks {
+    compileJava {
+        options.encoding = Charsets.UTF_8.name()
+        options.release.set(17)
+    }
+    // this is for relocation
+    shadowJar {
+        relocate("redis.clients.jedis", "com.imaginarycode.minecraft.redisbungee.internal.jedis")
+        relocate("redis.clients.util", "com.imaginarycode.minecraft.redisbungee.internal.jedisutil")
+    }
+}
+
+```
+
+example for Maven *only the shade part*:
+```xml
+
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-shade-plugin</artifactId>
+    <version>3.2.4</version>
+    <configuration>
+        <relocations>
+            <relocation>
+                <pattern>redis.clients.jedis</pattern>
+                <shadedPattern>com.imaginarycode.minecraft.redisbungee.internal.jedis</shadedPattern>
+            </relocation>
+            <relocation>
+                <pattern>redis.clients.util</pattern>
+                <shadedPattern>com.imaginarycode.minecraft.redisbungee.internal.jedisutil</shadedPattern>
+            </relocation>
+        </relocations>
+    </configuration>
+    <executions>
+        <execution>
+            <phase>package</phase>
+            <goals>
+                <goal>shade</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
+```
 
 ### Javadocs
 
-* API: https://ci.limework.net/RedisBungee/RedisBungee-API/build/docs/javadoc/
-* Velocity: https://ci.limework.net/RedisBungee/RedisBungee-Velocity/build/docs/javadoc/
-* Bungeecord: https://ci.limework.net/RedisBungee/RedisBungee-Bungee/build/docs/javadoc/
-
-
-
-
+* API: https://ci.limework.net/ValioBungee/api/build/docs/javadoc/
+* Velocity: https://ci.limework.net/ValioBungee/proxies/velocity/velocity-api/build/docs/javadoc/
+* Bungeecord: https://ci.limework.net/ValioBungee/proxies/bungeecord/bungeecord-api/build/docs/javadoc/
 
 
 ## Plugin Messaging (Bukkit or any downstream server) ##

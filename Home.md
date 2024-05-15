@@ -14,13 +14,13 @@ RedisBungee is currently used in production on several large and well-known Mine
 
 ## Installation. ##
 
-- [Installation](https://github.com/Limework/RedisBungee/wiki/Installation)
-- [Usage](https://github.com/Limework/RedisBungee/wiki/Usage)
-- [Configuration](https://github.com/Limework/RedisBungee/wiki/Configuration)
+- [Installation](https://github.com/ProxioDev/ValioBungee/wiki/Installation)
+- [Usage](https://github.com/ProxioDev/ValioBungee/wiki/Usage)
+- [Configuration](https://github.com/ProxioDev/ValioBungee/wiki/Configuration)
 
 ## Usage ##
 
-- [Commands](https://github.com/Limework/RedisBungee/wiki/Commands)
-- [API](https://github.com/Limework/RedisBungee/wiki/API)
-- [Plugins with RedisBungee support](https://github.com/Limework/RedisBungee/wiki/Plugins)
+- [Commands](https://github.com/ProxioDev/ValioBungee/wiki/Commands)
+- [API](https://github.com/ProxioDev/ValioBungee/wiki/API)
+- [Plugins with RedisBungee support](https://github.com/ProxioDev/ValioBungee/wiki/Plugins)
 

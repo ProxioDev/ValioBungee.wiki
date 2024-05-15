@@ -24,6 +24,6 @@ Installing RedisBungee and connecting it to your other proxies is easy.
 
 ## Installation ##
 
-1. Download RedisBungee for your proxy platform from https://github.com/ProxioDev/RedisBungee/releases
+1. Download RedisBungee for your proxy platform from https://github.com/ProxioDev/ValioBungee/releases
 2. install the plugin into the plugins folder
-3. configure the proxy SEE [Configuration](https://github.com/Limework/RedisBungee/wiki/Configuration)
+3. configure the proxy SEE [Configuration](https://github.com/ProxioDev/ValioBungee/wiki/Configuration)
